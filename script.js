@@ -138,7 +138,7 @@ const PORTFOLIO_EVENTS = [
         githubUrl: "https://github.com/docchula/DataPrivacySMCU",
         organization: "Docchula",
         isPrivate: true,
-        role: "Helped with the Laravel 13 and Barney migration."
+        role: "DataPrivacy staff member and Helped with the Laravel 13 and Barney migration."
       },
       {
         name: "fake-el-player",
